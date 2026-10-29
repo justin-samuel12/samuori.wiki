@@ -48,9 +48,9 @@ Each image links to its dark version.
 
 [<img src="images/developer-builds-light.png" alt="Build runs" width="720">](images/developer-builds-dark.png)
 
-### A build with its log and validation checks
+### A finished build: next step, validation checks and log
 
-[<img src="images/developer-build-light.png" alt="A build with its log and validation checks" width="720">](images/developer-build-dark.png)
+[<img src="images/developer-build-light.png" alt="A finished build: next step, validation checks and log" width="720">](images/developer-build-dark.png)
 
 ### A build in progress, with its live log
 
@@ -110,9 +110,9 @@ Each image links to its dark version.
 
 [<img src="images/admin-overview-light.png" alt="Overview, with every workspace" width="720">](images/admin-overview-dark.png)
 
-### Administration overview
+### Health
 
-[<img src="images/admin-administration-light.png" alt="Administration overview" width="720">](images/admin-administration-dark.png)
+[<img src="images/admin-administration-light.png" alt="Health" width="720">](images/admin-administration-dark.png)
 
 ### Teams
 
@@ -122,21 +122,21 @@ Each image links to its dark version.
 
 [<img src="images/admin-users-light.png" alt="Users & roles" width="720">](images/admin-users-dark.png)
 
-### Identity providers
+### Identity & sign-in
 
-[<img src="images/admin-identity-light.png" alt="Identity providers" width="720">](images/admin-identity-dark.png)
+[<img src="images/admin-identity-light.png" alt="Identity & sign-in" width="720">](images/admin-identity-dark.png)
 
-### Nodes & workers
+### Workers & pools
 
-[<img src="images/admin-workers-light.png" alt="Nodes & workers" width="720">](images/admin-workers-dark.png)
+[<img src="images/admin-workers-light.png" alt="Workers & pools" width="720">](images/admin-workers-dark.png)
 
 ### Servers
 
 [<img src="images/admin-servers-light.png" alt="Servers" width="720">](images/admin-servers-dark.png)
 
-### Capacity & activity
+### Capacity
 
-[<img src="images/admin-capacity-light.png" alt="Capacity & activity" width="720">](images/admin-capacity-dark.png)
+[<img src="images/admin-capacity-light.png" alt="Capacity" width="720">](images/admin-capacity-dark.png)
 
 ### Build engines
 
@@ -150,13 +150,13 @@ Each image links to its dark version.
 
 [<img src="images/admin-queue-light.png" alt="Build queue" width="720">](images/admin-queue-dark.png)
 
-### Registries
+### Registries & destinations
 
-[<img src="images/admin-registries-light.png" alt="Registries" width="720">](images/admin-registries-dark.png)
+[<img src="images/admin-registries-light.png" alt="Registries & destinations" width="720">](images/admin-registries-dark.png)
 
-### Recipes & base images
+### Recipes & runtimes
 
-[<img src="images/admin-recipes-light.png" alt="Recipes & base images" width="720">](images/admin-recipes-dark.png)
+[<img src="images/admin-recipes-light.png" alt="Recipes & runtimes" width="720">](images/admin-recipes-dark.png)
 
 ### Build policies
 
@@ -170,21 +170,21 @@ Each image links to its dark version.
 
 [<img src="images/admin-certificates-light.png" alt="Certificates" width="720">](images/admin-certificates-dark.png)
 
-### Network egress
+### Egress
 
-[<img src="images/admin-egress-light.png" alt="Network egress" width="720">](images/admin-egress-dark.png)
+[<img src="images/admin-egress-light.png" alt="Egress" width="720">](images/admin-egress-dark.png)
 
-### Quarantined images
+### Quarantines
 
-[<img src="images/admin-quarantines-light.png" alt="Quarantined images" width="720">](images/admin-quarantines-dark.png)
+[<img src="images/admin-quarantines-light.png" alt="Quarantines" width="720">](images/admin-quarantines-dark.png)
 
-### Observability & Audit
+### Audit & observability
 
-[<img src="images/admin-observability-light.png" alt="Observability & Audit" width="720">](images/admin-observability-dark.png)
+[<img src="images/admin-observability-light.png" alt="Audit & observability" width="720">](images/admin-observability-dark.png)
 
-### Artifact storage
+### Storage
 
-[<img src="images/admin-storage-light.png" alt="Artifact storage" width="720">](images/admin-storage-dark.png)
+[<img src="images/admin-storage-light.png" alt="Storage" width="720">](images/admin-storage-dark.png)
 
 ### Messaging
 
@@ -202,13 +202,17 @@ Each image links to its dark version.
 
 [<img src="images/admin-database-light.png" alt="Database" width="720">](images/admin-database-dark.png)
 
-### Backup & Restore
+### Backups
 
-[<img src="images/admin-backups-light.png" alt="Backup & Restore" width="720">](images/admin-backups-dark.png)
+[<img src="images/admin-backups-light.png" alt="Backups" width="720">](images/admin-backups-dark.png)
 
-### Upgrades & Diagnostics
+### Export & import configuration
 
-[<img src="images/admin-upgrades-light.png" alt="Upgrades & Diagnostics" width="720">](images/admin-upgrades-dark.png)
+[<img src="images/admin-configuration-light.png" alt="Export & import configuration" width="720">](images/admin-configuration-dark.png)
+
+### Upgrades & diagnostics
+
+[<img src="images/admin-upgrades-light.png" alt="Upgrades & diagnostics" width="720">](images/admin-upgrades-dark.png)
 
 ### About Samuori
 
