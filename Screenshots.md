@@ -210,6 +210,10 @@ Each image links to its dark version.
 
 [<img src="images/admin-configuration-light.png" alt="Export & import configuration" width="720">](images/admin-configuration-dark.png)
 
+### Branding
+
+[<img src="images/admin-branding-light.png" alt="Branding" width="720">](images/admin-branding-dark.png)
+
 ### Upgrades & diagnostics
 
 [<img src="images/admin-upgrades-light.png" alt="Upgrades & diagnostics" width="720">](images/admin-upgrades-dark.png)
